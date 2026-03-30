@@ -4,6 +4,7 @@ End-to-end image retrieval system organized into reusable Python modules. The pr
 
 ## Repository Layout
 
+```text
 AI-Powered Image Retrieval With Vector Databases/
 |-- app/
 |   |-- Home.py
@@ -40,6 +41,7 @@ AI-Powered Image Retrieval With Vector Databases/
 |-- instructions.md
 |-- README.md
 `-- requirements.txt
+```
 
 
 ## What the Project Includes
@@ -161,5 +163,4 @@ docker run --rm -p 8501:8501 -v ${PWD}/artifacts:/workspace/artifacts image-retr
 - `artifacts/retrieval/evaluation.json`
 - `artifacts/retrieval/visualizations/pca_embedding_plot.png`
 - `artifacts/retrieval/visualizations/tsne_embedding_plot.png`
-
 
